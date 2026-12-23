@@ -22,7 +22,6 @@ class Counter extends StatelessWidget {
             SizedBox(height: 20),
             ElevatedButton(
               onPressed: () {
-                context.read<CounterBloc>().add(Increment(1));
               },
               child: Text('Increment'),
             ),
@@ -30,7 +29,6 @@ class Counter extends StatelessWidget {
             SizedBox(height: 20),
             ElevatedButton(
               onPressed: () {
-                context.read<CounterBloc>().add(Decrement(1));
               },
               child: Text('Decrement'),
             ),
@@ -38,7 +36,6 @@ class Counter extends StatelessWidget {
             SizedBox(height: 20),
             ElevatedButton(
               onPressed: () {
-                context.read<CounterBloc>().add(Reset(00));
               },
               child: Text('Reset'),
             ),

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # flutter_bloc_practices
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Practicing-Bloc-in-Flutter
+>>>>>>> 796aadf888fe33e82c88ae4c27aa1cd3bb8990c1
